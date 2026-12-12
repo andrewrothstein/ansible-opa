@@ -1,6 +1,6 @@
 ---
 # defaults file for opa
-opa_ver: v1.23.0
+opa_ver: v1.23.2
 opa_mirror: https://github.com/open-policy-agent/opa/releases/download
 opa_arch_map:
   aarch64: arm64_static
@@ -1495,3 +1495,29 @@ opa_checksums:
     darwin_arm64_static: sha256:d20ed65d9aefffa419eb59a270f95f00104d98177649c292eb2761eaa1e03651
     # https://github.com/open-policy-agent/opa/releases/download/v1.23.0/opa_windows_amd64.exe.sha256
     windows_amd64: sha256:ceac79fc9f9ee73a27429e8f291f8841d6638768db2e93be2bab277f5fdfaf1c
+  v1.23.1:
+    # https://github.com/open-policy-agent/opa/releases/download/v1.23.1/opa_linux_amd64.sha256
+    linux_amd64: sha256:48a18d42c9b012c3a37ca0092136bd7aefe45a5c97d480e6478ac56dfd7fda82
+    # https://github.com/open-policy-agent/opa/releases/download/v1.23.1/opa_linux_amd64_static.sha256
+    linux_amd64_static: sha256:28e00fd0db09f55ebed607fbb8b94071ade8a01b98827a8133657b576220e237
+    # https://github.com/open-policy-agent/opa/releases/download/v1.23.1/opa_linux_arm64_static.sha256
+    linux_arm64_static: sha256:6fa7e7d9b462956b8de01b2e9a309290651c8b2c3c92558b8e3ef2df6d9c16a3
+    # https://github.com/open-policy-agent/opa/releases/download/v1.23.1/opa_darwin_amd64.sha256
+    darwin_amd64: sha256:1cf4c494e065152b9c3dd84d4730a6b786dad67e33dfd2a81929d7465809367d
+    # https://github.com/open-policy-agent/opa/releases/download/v1.23.1/opa_darwin_arm64_static.sha256
+    darwin_arm64_static: sha256:f81b5ecd1c91bceed8fd102d7125be21d21aa7e6ed619974183a734c87208e02
+    # https://github.com/open-policy-agent/opa/releases/download/v1.23.1/opa_windows_amd64.exe.sha256
+    windows_amd64: sha256:7a16f0423a111532cf809673debc6eceb819466d148e90219d8dc2cfb64e0acc
+  v1.23.2:
+    # https://github.com/open-policy-agent/opa/releases/download/v1.23.2/opa_linux_amd64.sha256
+    linux_amd64: sha256:a5aa13e8cabb452a326dcf281158f716e3b8efcc80edd32e506d8aa119560c51
+    # https://github.com/open-policy-agent/opa/releases/download/v1.23.2/opa_linux_amd64_static.sha256
+    linux_amd64_static: sha256:287fd4055e516c612d6beaf04d29413cdea2c3bcbac57d8e0b385f83ec025c5b
+    # https://github.com/open-policy-agent/opa/releases/download/v1.23.2/opa_linux_arm64_static.sha256
+    linux_arm64_static: sha256:180f52928b6463ea98c00888bcc2b099cfe2a0bbe1ba167d30c3fe9a1ea050cb
+    # https://github.com/open-policy-agent/opa/releases/download/v1.23.2/opa_darwin_amd64.sha256
+    darwin_amd64: sha256:69ba51f90105339b3803f57a855d01f8db1480616cd2a35d5630c3063aac1358
+    # https://github.com/open-policy-agent/opa/releases/download/v1.23.2/opa_darwin_arm64_static.sha256
+    darwin_arm64_static: sha256:be2c309fcc165ff6a8b265ff04b5e96be8b7898c9e3f655542d3a40999479088
+    # https://github.com/open-policy-agent/opa/releases/download/v1.23.2/opa_windows_amd64.exe.sha256
+    windows_amd64: sha256:756e0cef0728faa766bdb3658398cc2217d54d131f8a9fb1fe1736f1172b9f56
